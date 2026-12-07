@@ -5,9 +5,10 @@
 	(uuid "3b84b015-9a2c-4738-9079-eaed691fd25e")
 	(paper "A3")
 	(lib_symbols
-		(symbol "Connector:Conn_ARM_JTAG_SWD_10"
+		(symbol "Connector_Generic:Conn_01x12"
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -15,25 +16,23 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at -2.54 16.51 0)
+				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
-			(property "Value" "Conn_ARM_JTAG_SWD_10"
-				(at -2.54 13.97 0)
+			(property "Value" "Conn_01x12"
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right bottom)
 				)
 			)
 			(property "Footprint" ""
@@ -47,18 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
-				(at -8.89 -31.75 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -69,7 +57,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
+			(property "Description" "Generic connector, single row, 01x12, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -80,7 +68,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "PinHeader?2x05?P1.27mm*"
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -91,10 +79,21 @@
 					)
 				)
 			)
-			(symbol "Conn_ARM_JTAG_SWD_10_0_1"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x12_1_1"
 				(rectangle
-					(start -10.16 12.7)
-					(end 10.16 -12.7)
+					(start -1.27 13.97)
+					(end 1.27 -16.51)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -104,10 +103,10 @@
 					)
 				)
 				(rectangle
-					(start -2.794 -12.7)
-					(end -2.286 -11.684)
+					(start -1.27 12.827)
+					(end 0 12.573)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -115,10 +114,10 @@
 					)
 				)
 				(rectangle
-					(start -0.254 12.7)
-					(end 0.254 11.684)
+					(start -1.27 10.287)
+					(end 0 10.033)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -126,10 +125,10 @@
 					)
 				)
 				(rectangle
-					(start -0.254 -12.7)
-					(end 0.254 -11.684)
+					(start -1.27 7.747)
+					(end 0 7.493)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -137,10 +136,10 @@
 					)
 				)
 				(rectangle
-					(start 9.144 2.286)
-					(end 10.16 2.794)
+					(start -1.27 5.207)
+					(end 0 4.953)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -148,10 +147,10 @@
 					)
 				)
 				(rectangle
-					(start 10.16 7.874)
-					(end 9.144 7.366)
+					(start -1.27 2.667)
+					(end 0 2.413)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -159,10 +158,10 @@
 					)
 				)
 				(rectangle
-					(start 10.16 -0.254)
-					(end 9.144 0.254)
+					(start -1.27 0.127)
+					(end 0 -0.127)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -170,33 +169,75 @@
 					)
 				)
 				(rectangle
-					(start 10.16 -2.794)
-					(end 9.144 -2.286)
+					(start -1.27 -2.413)
+					(end 0 -2.667)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "Conn_ARM_JTAG_SWD_10_1_1"
 				(rectangle
-					(start 9.144 -5.334)
-					(end 10.16 -4.826)
+					(start -1.27 -4.953)
+					(end 0 -5.207)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(pin power_in line
-					(at 0 15.24 270)
-					(length 2.54)
-					(name "VTref"
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -12.573)
+					(end 0 -12.827)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -15.113)
+					(end 0 -15.367)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 12.7 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -211,10 +252,10 @@
 						)
 					)
 				)
-				(pin bidirectional line
-					(at 12.7 0 180)
-					(length 2.54)
-					(name "SWDIO/TMS"
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -229,10 +270,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -15.24 90)
-					(length 2.54)
-					(name "GND"
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -247,10 +288,10 @@
 						)
 					)
 				)
-				(pin output line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "SWCLK/TCK"
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -266,10 +307,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -15.24 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -284,10 +324,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "SWO/TDO"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -302,11 +342,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -10.16 0 0)
-					(length 2.54)
-					(hide yes)
-					(name "KEY"
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -321,10 +360,10 @@
 						)
 					)
 				)
-				(pin output line
-					(at 12.7 -5.08 180)
-					(length 2.54)
-					(name "NC/TDI"
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -340,9 +379,9 @@
 					)
 				)
 				(pin passive line
-					(at -2.54 -15.24 90)
-					(length 2.54)
-					(name "GNDDetect"
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -357,10 +396,10 @@
 						)
 					)
 				)
-				(pin open_collector line
-					(at 12.7 7.62 180)
-					(length 2.54)
-					(name "~{RESET}"
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -368,6 +407,42 @@
 						)
 					)
 					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -15.24 0)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2044,6 +2119,192 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PCM_SparkFun-Capacitor:10uF_0402_6.3V_20%"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10uF"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PROD_ID" "CAP-14848"
+				(at -1.27 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "6.3V"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "20%"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "10uF_0402_6.3V_20%_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "10uF_0402_6.3V_20%_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_SparkFun-Capacitor:10uF_0805_25V_10%"
 			(pin_numbers
 				(hide yes)
@@ -2223,6 +2484,231 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_SparkFun-Clock:Crystal_12MHz_2.5x2.0mm"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "12MHz"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PCM_SparkFun-Clock:Crystal_SMD_2.5x2.0mm"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ecsxtal.com/store/pdf/ECX-2236B.pdf"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Crystal"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PROD_ID" "XTAL-15540"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_12MHz_2.5x2.0mm_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -0.762) (xy -1.27 0.762)
+					)
+					(stroke
+						(width 0.381)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 -1.905) (xy 1.27 -1.905) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 1.524)
+					(end 0.762 -1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.762) (xy 1.27 0.762)
+					)
+					(stroke
+						(width 0.381)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_12MHz_2.5x2.0mm_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.635)
+					(hide yes)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.762 0.762)
 							)
 						)
 					)
@@ -2689,6 +3175,198 @@
 			)
 			(property "PROD_ID" "CONN-10492"
 				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "SparkFun connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_JST_P1.0mm_Horizontal_SMD_1_1"
+				(polyline
+					(pts
+						(xy -1.27 3.81) (xy -3.81 3.81) (xy -3.81 5.08) (xy 3.81 5.08) (xy 3.81 -5.08) (xy -3.81 -5.08)
+						(xy -3.81 -3.81) (xy -1.27 -3.81) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start 0.635 5.08)
+					(end 1.905 4.445)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.635 -4.445)
+					(end 1.905 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PCM_SparkFun-Connector:Conn_01x05_JST_P1.0mm_Horizontal_SMD"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 8.636 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at -0.254 -9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PCM_SparkFun-Connector:JST_1x05_P1.0mm_Horizontal_SMD"
+				(at -0.254 -11.684 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+				(at -0.254 -14.224 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Right angle SMD polarized connector"
+				(at -0.254 -16.764 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PROD_ID" "CONN-20121"
+				(at 0 -19.304 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3378,6 +4056,42 @@
 						)
 					)
 					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4804,7 +5518,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -11.43 7.62 0)
 					(length 2.54)
 					(name "TXD1"
@@ -4822,7 +5536,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -11.43 5.08 0)
 					(length 2.54)
 					(name "GND"
@@ -4840,7 +5554,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -11.43 2.54 0)
 					(length 2.54)
 					(name "VCC"
@@ -4858,7 +5572,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at -11.43 0 0)
 					(length 2.54)
 					(name "RXD1"
@@ -4876,7 +5590,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -11.43 -2.54 0)
 					(length 2.54)
 					(name "GND"
@@ -4894,7 +5608,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -11.43 -5.08 0)
 					(length 2.54)
 					(name "TXD2"
@@ -4912,7 +5626,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at -11.43 -7.62 0)
 					(length 2.54)
 					(name "RXD2"
@@ -4930,7 +5644,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 11.43 -7.62 180)
 					(length 2.54)
 					(name "STB2"
@@ -4948,7 +5662,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 11.43 -5.08 180)
 					(length 2.54)
 					(name "CANL2"
@@ -4966,7 +5680,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 11.43 -2.54 180)
 					(length 2.54)
 					(name "CANH2"
@@ -4984,7 +5698,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 11.43 0 180)
 					(length 2.54)
 					(name "VIO"
@@ -5303,6 +6017,12 @@
 		(uuid "57e9fe3f-3c6e-42dd-a3cb-38ecd8996087")
 	)
 	(junction
+		(at 148.59 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6435e5b7-43d8-4885-866c-14a272da988a")
+	)
+	(junction
 		(at 124.46 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5325,6 +6045,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97e28a87-58e0-4b33-880c-6a054bd39d9b")
+	)
+	(junction
+		(at 308.61 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4b666bb-5895-44b6-ad36-6e75b9cf137b")
+	)
+	(junction
+		(at 137.16 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4fd1a5a-0523-4e90-bebc-9f8b490a678d")
 	)
 	(junction
 		(at 356.87 168.91)
@@ -5443,16 +6175,12 @@
 		(uuid "82d456e6-7200-4ac6-b8f8-e14ae005b63a")
 	)
 	(no_connect
-		(at 203.2 223.52)
-		(uuid "86dc24ec-3942-4506-ae97-c386b10ae325")
-	)
-	(no_connect
 		(at 187.96 80.01)
 		(uuid "89762437-4c4b-447e-a128-b3f78464fbc2")
 	)
 	(no_connect
-		(at 154.94 118.11)
-		(uuid "919fa7ed-fbb4-444d-a925-318f0fd6e423")
+		(at 154.94 105.41)
+		(uuid "961208c0-f75b-4836-a4d6-404eb2799fba")
 	)
 	(no_connect
 		(at 165.1 156.21)
@@ -5489,10 +6217,6 @@
 	(no_connect
 		(at 175.26 156.21)
 		(uuid "dc469df7-e61d-4c9c-871e-d69504f67462")
-	)
-	(no_connect
-		(at 154.94 120.65)
-		(uuid "e098adc0-9f4b-47d9-a225-529d631f812f")
 	)
 	(no_connect
 		(at 154.94 133.35)
@@ -5539,6 +6263,16 @@
 			(type default)
 		)
 		(uuid "0053b5cc-5266-4ff8-b0f4-c8aba4598be4")
+	)
+	(wire
+		(pts
+			(xy 308.61 49.53) (xy 308.61 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04037eeb-e7dd-4f47-845d-563e2cf6fd85")
 	)
 	(wire
 		(pts
@@ -5722,6 +6456,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 77.47) (xy 172.72 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28c76f34-44f3-43d5-b973-2ad9246a6f74")
+	)
+	(wire
+		(pts
 			(xy 81.28 34.29) (xy 81.28 36.83)
 		)
 		(stroke
@@ -5752,6 +6496,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 88.9) (xy 151.13 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8a0a92-ca78-4a9c-b836-cab53c73c4af")
+	)
+	(wire
+		(pts
 			(xy 341.63 73.66) (xy 344.17 73.66)
 		)
 		(stroke
@@ -5759,6 +6513,16 @@
 			(type default)
 		)
 		(uuid "2fa1c876-67cb-4ff3-9f6c-5634d8499bd9")
+	)
+	(wire
+		(pts
+			(xy 124.46 80.01) (xy 129.54 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fa4cb6a-5ca5-4c09-92d9-73bdc348d7dc")
 	)
 	(wire
 		(pts
@@ -5829,16 +6593,6 @@
 			(type default)
 		)
 		(uuid "39646d82-087b-4654-8989-1abad9ab7373")
-	)
-	(wire
-		(pts
-			(xy 203.2 218.44) (xy 212.09 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a052f33-2bf0-41c3-927e-f077102bd0ad")
 	)
 	(wire
 		(pts
@@ -6082,6 +6836,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 49.53) (xy 308.61 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649d53e4-21aa-4af0-86f9-de3c3d4407fd")
+	)
+	(wire
+		(pts
 			(xy 281.94 49.53) (xy 281.94 54.61)
 		)
 		(stroke
@@ -6122,6 +6886,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 81.28) (xy 148.59 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c67e7e7-3744-4d78-8e45-a0e3fd5ea512")
+	)
+	(wire
+		(pts
 			(xy 339.09 203.2) (xy 351.79 203.2)
 		)
 		(stroke
@@ -6132,7 +6906,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 49.53) (xy 294.64 49.53)
+			(xy 281.94 49.53) (xy 297.18 49.53)
 		)
 		(stroke
 			(width 0)
@@ -6202,6 +6976,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 120.65) (xy 154.94 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2e323c-fa61-46e5-98f8-cca7d5638e0a")
+	)
+	(wire
+		(pts
 			(xy 128.27 86.36) (xy 128.27 92.71)
 		)
 		(stroke
@@ -6209,16 +6993,6 @@
 			(type default)
 		)
 		(uuid "7a590504-3850-4e2a-b15c-8ddfd037d54a")
-	)
-	(wire
-		(pts
-			(xy 203.2 220.98) (xy 205.74 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a8873a0-1336-421f-8623-3e94f9e48098")
 	)
 	(wire
 		(pts
@@ -6279,6 +7053,16 @@
 			(type default)
 		)
 		(uuid "8334d319-ab32-41a7-92a1-36a55f5dfdb0")
+	)
+	(wire
+		(pts
+			(xy 143.51 91.44) (xy 143.51 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "845eab52-222c-41ed-b1d5-b4dace9cd8de")
 	)
 	(wire
 		(pts
@@ -6372,17 +7156,27 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 215.9) (xy 207.01 215.9)
+			(xy 308.61 57.15) (xy 322.58 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9a6ea17e-deee-4eb3-8e5f-b495642a416a")
+		(uuid "95cfb5ab-6ef1-4777-94ad-360ec10cfee5")
 	)
 	(wire
 		(pts
-			(xy 190.5 233.68) (xy 190.5 237.49)
+			(xy 146.05 118.11) (xy 154.94 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "964fa4fe-a51b-45fb-83bd-f842a6a554ca")
+	)
+	(wire
+		(pts
+			(xy 186.69 218.44) (xy 182.88 218.44)
 		)
 		(stroke
 			(width 0)
@@ -6449,16 +7243,6 @@
 			(type default)
 		)
 		(uuid "a06f1252-bab5-4005-be54-82e6bebd8ae0")
-	)
-	(wire
-		(pts
-			(xy 299.72 49.53) (xy 309.88 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a18a2553-7eae-441b-a9e7-3a1335d7b55a")
 	)
 	(wire
 		(pts
@@ -6532,6 +7316,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 223.52) (xy 186.69 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afd179e8-dd9a-4d1f-8164-dd30a0d176f2")
+	)
+	(wire
+		(pts
 			(xy 327.66 113.03) (xy 339.09 113.03)
 		)
 		(stroke
@@ -6539,6 +7333,16 @@
 			(type default)
 		)
 		(uuid "b073fe83-7616-4be7-ae1a-2e8af14e1822")
+	)
+	(wire
+		(pts
+			(xy 180.34 215.9) (xy 186.69 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b097659d-8625-4c65-8a93-c4f2ef39988f")
 	)
 	(wire
 		(pts
@@ -6592,6 +7396,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 49.53) (xy 297.18 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcda3483-378e-49cf-849e-0e38caddee8f")
+	)
+	(wire
+		(pts
 			(xy 334.01 193.04) (xy 351.79 193.04)
 		)
 		(stroke
@@ -6642,6 +7456,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 220.98) (xy 186.69 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6339c8f-00ea-4fc8-9027-be8133ef040d")
+	)
+	(wire
+		(pts
 			(xy 279.4 83.82) (xy 292.1 83.82)
 		)
 		(stroke
@@ -6672,16 +7496,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 210.82) (xy 207.01 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbc3a045-4169-4d39-9b04-000697ad9c67")
-	)
-	(wire
-		(pts
 			(xy 327.66 64.77) (xy 339.09 64.77)
 		)
 		(stroke
@@ -6689,6 +7503,26 @@
 			(type default)
 		)
 		(uuid "cce849d6-17ed-451b-a9f0-12476ad793a6")
+	)
+	(wire
+		(pts
+			(xy 148.59 72.39) (xy 148.59 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0294b2d-9265-48cd-a3ae-7e2549157633")
+	)
+	(wire
+		(pts
+			(xy 297.18 57.15) (xy 308.61 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d05f4ff9-71f6-4fd1-95b2-8b23590e0a9f")
 	)
 	(wire
 		(pts
@@ -6709,16 +7543,6 @@
 			(type default)
 		)
 		(uuid "d2756e00-9ebc-4658-8fc3-62362f92448b")
-	)
-	(wire
-		(pts
-			(xy 190.5 196.85) (xy 190.5 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7731ef8-30a4-4165-803b-63f00b2fe2cf")
 	)
 	(wire
 		(pts
@@ -6812,6 +7636,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 88.9) (xy 148.59 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e041e94c-1ade-4ba3-bf92-c037b43df2a6")
+	)
+	(wire
+		(pts
 			(xy 349.25 102.87) (xy 349.25 107.95)
 		)
 		(stroke
@@ -6829,6 +7663,26 @@
 			(type default)
 		)
 		(uuid "e18eba7f-3486-4d4e-bf42-d4dec7d84e01")
+	)
+	(wire
+		(pts
+			(xy 134.62 80.01) (xy 137.16 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4374780-9455-453e-bc4a-31e927bfd8ff")
+	)
+	(wire
+		(pts
+			(xy 137.16 76.2) (xy 137.16 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6e81433-bea0-4fe7-9d84-6f734b2974c2")
 	)
 	(wire
 		(pts
@@ -6852,13 +7706,13 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 233.68) (xy 187.96 241.3)
+			(xy 137.16 80.01) (xy 137.16 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ecfc0154-fab1-4acf-87d6-973c9bc9bcea")
+		(uuid "eeb1b26e-5cf0-4662-b218-76896fffdc1a")
 	)
 	(wire
 		(pts
@@ -6960,6 +7814,16 @@
 		)
 		(uuid "02c125a0-34c1-4db6-a20e-a27be2697d1f")
 	)
+	(label "EXTAL"
+		(at 148.59 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0482574f-5b13-48cb-9f0e-9f5bc4bb5649")
+	)
 	(label "NRST"
 		(at 128.27 86.36 0)
 		(effects
@@ -7041,12 +7905,12 @@
 		(uuid "1634e2e2-7928-418f-8de8-16fbcf274191")
 	)
 	(label "SWCLK"
-		(at 207.01 215.9 0)
+		(at 180.34 215.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1709cb85-7cdf-4ee4-a1fa-46338acb97ff")
 	)
@@ -7131,12 +7995,12 @@
 		(uuid "4d695f41-0126-48a6-8bfb-490bb9a9f907")
 	)
 	(label "SWO"
-		(at 205.74 220.98 0)
+		(at 180.34 223.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4faaf572-af77-4f51-a225-d58e8e82f7a7")
 	)
@@ -7289,6 +8153,16 @@
 			(justify left bottom)
 		)
 		(uuid "8ac4e063-2c5f-4f7a-9a49-65c7155cc674")
+	)
+	(label "XTAL"
+		(at 146.05 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bb13b40-c993-4112-9dc5-e49e4ff3217d")
 	)
 	(label "SD_DET"
 		(at 318.77 222.25 90)
@@ -7501,14 +8375,24 @@
 		(uuid "c9976c4e-407c-473d-8b8b-6b524fee8bec")
 	)
 	(label "SWDIO"
-		(at 212.09 218.44 0)
+		(at 180.34 220.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ca648beb-e8a6-4898-9cfa-ebea094c6dd5")
+	)
+	(label "XTAL"
+		(at 137.16 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ca648beb-e8a6-4898-9cfa-ebea094c6dd5")
+		(uuid "cc129c41-fb73-481f-8371-94c11781b514")
 	)
 	(label "VCC"
 		(at 281.94 54.61 0)
@@ -7612,7 +8496,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
-		(at 190.5 237.49 0)
+		(at 182.88 218.44 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7623,7 +8507,7 @@
 		(fields_autoplaced yes)
 		(uuid "00c14567-79a2-4453-b781-5306c68b8372")
 		(property "Reference" "#PWR041"
-			(at 190.5 243.84 0)
+			(at 176.53 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7634,7 +8518,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 241.3 0)
+			(at 179.07 218.44 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -7644,7 +8528,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 237.49 0)
+			(at 182.88 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7655,7 +8539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 237.49 0)
+			(at 182.88 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7666,7 +8550,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 246.38 0)
+			(at 173.99 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7690,7 +8574,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:3.3V")
-		(at 190.5 196.85 0)
+		(at 186.69 213.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7701,7 +8585,7 @@
 		(fields_autoplaced yes)
 		(uuid "02c8841d-54f7-41ff-b6f0-5779f82a1529")
 		(property "Reference" "#PWR040"
-			(at 190.5 200.66 0)
+			(at 190.5 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7712,7 +8596,7 @@
 			)
 		)
 		(property "Value" "3.3V"
-			(at 190.5 193.04 0)
+			(at 182.88 213.36 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -7722,7 +8606,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 196.85 0)
+			(at 186.69 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7733,7 +8617,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 196.85 0)
+			(at 186.69 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7744,7 +8628,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 190.5 203.2 0)
+			(at 193.04 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7761,6 +8645,108 @@
 			(project "botz-nxp"
 				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-Connector:Conn_01x05_JST_P1.0mm_Horizontal_SMD")
+		(at 191.77 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02d701bf-fe08-4ce5-a583-609b5a16d324")
+		(property "Reference" "J4"
+			(at 196.85 217.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 196.85 219.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_SparkFun-Connector:JST_1x05_P1.0mm_Horizontal_SMD"
+			(at 191.516 230.124 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+			(at 191.516 232.664 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Right angle SMD polarized connector"
+			(at 191.516 235.204 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "CONN-20121"
+			(at 191.77 237.744 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "ec7604a4-8872-4cc3-a7ae-563d8a8c1e71")
+		)
+		(pin "4"
+			(uuid "72dfad96-2c69-4328-8cb2-b8a921df3098")
+		)
+		(pin "5"
+			(uuid "2da71a66-2dd7-4837-83d4-df04abd428a7")
+		)
+		(pin "1"
+			(uuid "8893f863-13b7-4a0b-8499-ba3a5ef8cfb0")
+		)
+		(pin "2"
+			(uuid "4c5cb37a-6dff-496d-acf5-f384b60fc006")
+		)
+		(instances
+			(project "botz-nxp"
+				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -8641,6 +9627,117 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-Capacitor:10uF_0402_6.3V_20%")
+		(at 132.08 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "18c22596-a7b8-40a9-b4b4-030c027b8d53")
+		(property "Reference" "C11"
+			(at 132.0863 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8.2pF"
+			(at 132.0863 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+			(at 143.51 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
+			(at 148.59 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 151.13 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "CAP-14848"
+			(at 146.05 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 132.0863 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "5%"
+			(at 132.0863 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39bc79d8-9de4-4d09-8509-5be75f891d11")
+		)
+		(pin "2"
+			(uuid "efec535d-a49c-4e86-8108-95a9f4ac34dc")
+		)
+		(instances
+			(project "botz-nxp"
+				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%")
 		(at 144.78 33.02 0)
 		(unit 1)
@@ -9285,10 +10382,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3586b33b-27a9-4c34-810e-7e74a62e16b8")
-		(property "Reference" "#PWR042"
-			(at 187.96 247.65 0)
+		(uuid "430fbc6b-aadb-4e68-9518-8e533a779af9")
+		(property "Reference" "C10"
+			(at 306.07 59.182 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 306.07 56.388 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+			(at 308.61 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9298,18 +10416,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 187.96 245.11 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 241.3 0)
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
+			(at 308.61 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9319,8 +10427,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 187.96 241.3 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 308.61 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9330,8 +10438,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 250.19 0)
+		(property "PROD_ID" "CAP-25565"
+			(at 308.61 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9340,14 +10448,39 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Voltage" "16V"
+			(at 305.816 53.848 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 305.816 51.562 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "63f9729c-70d4-4dd4-b902-e57464563b97")
 		)
 		(pin "1"
-			(uuid "56c6bc6a-8910-4579-a346-9f89cb8b1be3")
+			(uuid "119458af-004e-42ba-bcd6-0048870fd838")
 		)
 		(instances
 			(project "botz-nxp"
 				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
-					(reference "#PWR042")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -9828,7 +10961,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-Capacitor:0.1uF_0402_16V_10%")
-		(at 297.18 49.53 90)
+		(at 297.18 54.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9838,7 +10971,7 @@
 		(dnp no)
 		(uuid "57f96def-a230-4e4a-ac6f-e4aa5dcbfe55")
 		(property "Reference" "C7"
-			(at 291.592 47.244 0)
+			(at 294.894 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9849,7 +10982,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 294.386 47.244 0)
+			(at 294.894 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9860,7 +10993,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
-			(at 308.61 49.53 0)
+			(at 297.18 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9871,7 +11004,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
-			(at 311.15 49.53 0)
+			(at 297.18 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9882,7 +11015,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 316.23 49.53 0)
+			(at 297.18 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9893,7 +11026,7 @@
 			)
 		)
 		(property "PROD_ID" "CAP-25565"
-			(at 313.69 49.53 0)
+			(at 297.18 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9904,7 +11037,7 @@
 			)
 		)
 		(property "Voltage" "16V"
-			(at 296.926 46.99 0)
+			(at 294.64 54.864 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9915,7 +11048,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 299.212 46.99 0)
+			(at 294.64 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10417,6 +11550,121 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-Capacitor:10uF_0402_6.3V_20%")
+		(at 148.59 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "680b918b-a1bb-49c3-8741-65abf01841ea")
+		(property "Reference" "C12"
+			(at 151.13 74.9362 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "8.2pF"
+			(at 151.13 77.4762 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PCM_SparkFun-Capacitor:C_0402_1005Metric"
+			(at 148.59 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/8/a/4/a/5/Kemet_Capacitor_Datasheet.pdf"
+			(at 148.59 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 148.59 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "CAP-14848"
+			(at 147.32 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 151.13 80.0162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "5%"
+			(at 151.13 82.5562 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "86dea31d-1800-484a-88f8-d43dc47af86f")
+		)
+		(pin "1"
+			(uuid "ed19c2a3-23a1-4471-9d28-b60392e14909")
+		)
+		(instances
+			(project "botz-nxp"
+				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:3.3V")
 		(at 115.57 30.48 0)
 		(unit 1)
@@ -10837,6 +12085,136 @@
 			(project "botz-nxp"
 				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-Clock:Crystal_12MHz_2.5x2.0mm")
+		(at 143.51 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "70112e4c-d9da-4149-9895-7108a7683762")
+		(property "Reference" "Y1"
+			(at 143.51 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "16MHz"
+			(at 143.51 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_SparkFun-Clock:Crystal_SMD_2.5x2.0mm"
+			(at 143.51 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2828559.html"
+			(at 143.51 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Crystal"
+			(at 143.51 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PROD_ID" "XTAL-15540"
+			(at 143.51 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NX2520SA-16MHZ-EXS00A-CS08206"
+			(at 143.51 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "NDK"
+			(at 143.51 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2828559"
+			(at 143.51 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d961271c-8a99-4b14-8bf0-fc011d4193a8")
+		)
+		(pin "2"
+			(uuid "09da8b73-974a-4206-b65a-9561e185257d")
+		)
+		(pin "3"
+			(uuid "c3762a55-135b-40b7-8827-0b12076bf765")
+		)
+		(pin "4"
+			(uuid "20114c06-ad27-49ed-a45e-7f4fe4edb98a")
+		)
+		(instances
+			(project "botz-nxp"
+				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -12525,7 +13903,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:GND")
-		(at 309.88 49.53 90)
+		(at 322.58 57.15 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12536,7 +13914,7 @@
 		(fields_autoplaced yes)
 		(uuid "a30c3315-57d6-4463-9b48-86d372f9d7da")
 		(property "Reference" "#PWR012"
-			(at 316.23 49.53 0)
+			(at 328.93 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12547,7 +13925,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 313.69 49.53 0)
+			(at 326.39 57.15 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -12557,7 +13935,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 309.88 49.53 0)
+			(at 322.58 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12568,7 +13946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 49.53 0)
+			(at 322.58 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12579,7 +13957,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 318.77 49.53 0)
+			(at 331.47 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12785,112 +14163,6 @@
 			(project "botz-nxp"
 				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_ARM_JTAG_SWD_10")
-		(at 190.5 218.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a84d6eea-4e73-4eea-b6b0-28ec474a0882")
-		(property "Reference" "J4"
-			(at 179.07 217.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Conn_ARM_JTAG_SWD_10"
-			(at 179.07 219.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "connectors:AMPHENOL_20021121-00010C1LF"
-			(at 190.5 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf"
-			(at 181.61 250.19 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"
-			(at 190.5 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "96350f2f-596d-4b91-8628-d23f6dacc0ba")
-		)
-		(pin "4"
-			(uuid "9919d6a8-6643-43ad-99c3-0700adf84f67")
-		)
-		(pin "1"
-			(uuid "204f7c03-96d4-4aaa-8f04-951f85d05cac")
-		)
-		(pin "2"
-			(uuid "37a9c65f-5cd0-418b-90c8-bd23b42b8a2e")
-		)
-		(pin "6"
-			(uuid "3eda5b92-d4d9-4872-a22a-674bd59b6348")
-		)
-		(pin "5"
-			(uuid "8ea681c0-d46a-43b9-ac52-f3adccb8480c")
-		)
-		(pin "8"
-			(uuid "0f218865-6846-4713-a40e-138b1e3a62b8")
-		)
-		(pin "10"
-			(uuid "b202ed1c-bebf-42cb-b7a6-5ae9c4df25d3")
-		)
-		(pin "7"
-			(uuid "b548c7f7-ad06-4c30-8ffb-e42e737dd244")
-		)
-		(pin "9"
-			(uuid "2c08b05e-9d6e-4dcc-9ba8-90b68ac22e35")
-		)
-		(instances
-			(project "botz-nxp"
-				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -13650,6 +14922,84 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 124.46 80.01 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc79202d-c818-46e9-87e7-5720d05ab4eb")
+		(property "Reference" "#PWR036"
+			(at 118.11 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 80.01 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "88dd5d66-d1d1-4168-a3a8-51a76cf07e90")
+		)
+		(instances
+			(project "botz-nxp"
+				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "PCM_SparkFun-PowerSymbol:3.3V")
 		(at 119.38 88.9 0)
 		(unit 1)
@@ -13815,6 +15165,84 @@
 			(project "botz-nxp"
 				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 148.59 72.39 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cffcd4e5-cac1-4719-8c7b-57c63dfaea30")
+		(property "Reference" "#PWR046"
+			(at 148.59 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 68.58 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47d66ecc-2984-4b3e-8848-5e7e84055650")
+		)
+		(instances
+			(project "botz-nxp"
+				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -14368,6 +15796,84 @@
 			(project "botz-nxp"
 				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 143.51 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e002feb5-7eb4-42ec-84c8-67fc64ca01bd")
+		(property "Reference" "#PWR034"
+			(at 143.51 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 97.79 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 143.51 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "237a9c30-55d0-4e16-989d-af06fdbc4298")
+		)
+		(instances
+			(project "botz-nxp"
+				(path "/3b84b015-9a2c-4738-9079-eaed691fd25e"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
